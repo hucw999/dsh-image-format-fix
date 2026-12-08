@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Image format fix",
+    "description": "Repairs pasted or dropped images whose bytes do not match their declared type, such as JPEG data named .png, so they upload as images instead of being refused.",
+    "detail": "docs/DETAIL.md"
+  }
+}
